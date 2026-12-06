@@ -26,7 +26,7 @@ Built by **Melquiades H.R.** · [Website](https://mecration.com/)
 ### 🧩 About MECRATION on GitHub
 Open-source web micro-apps, calculators, and simulators for **health**, **medicine**, and **scientific research**.
 
-- 💻 **Core Stack:** `HTML5` · `CSS3` · `JavaScript`
+- 💻 **Core Stack:** `HTML5` · `CSS3` · `JavaScript / TypeScript`
 
 ---
 
